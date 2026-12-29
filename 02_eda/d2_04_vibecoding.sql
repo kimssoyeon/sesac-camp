@@ -1,0 +1,6 @@
+-- part4. ai와 쿼리 생성
+----------------------------------------
+-- 1. 프로모션 유형 별 주문 수와 할인액 합
+-- prompt: commers.corders 테이블과 commerce.promotions 테이블을 통해
+-- 프로모션 유형 별 주문 수와 할인액 합을 조회할 수 있는 postgresql 쿼리를 작성해줘
+-- 출력할 컬럼: promo_id, promo_name, order_count, total_disc_amount
